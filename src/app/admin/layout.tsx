@@ -66,7 +66,7 @@ export default function AdminLayout({ children }: { children: React.ReactNode })
   if (state === "login" || state === "denied") return (
     <div className="adm center">
       <form className="card loginbox" onSubmit={login}>
-        <img src="/images/logo.webp" alt="Ramesht Bhawan" className="loginlogo" />
+        <img src="/images/logo.svg" alt="Ramesht Bhawan" className="loginlogo" />
         <h1>Admin Login</h1>
         {state === "denied" && (
           <p className="error">This account is not an admin. Ask the owner to add it to the admin_users table.
@@ -85,7 +85,7 @@ export default function AdminLayout({ children }: { children: React.ReactNode })
   return (
     <div className="adm">
       <aside className={`side ${menu ? "open" : ""}`}>
-        <img src="/images/logo.webp" alt="Ramesht Bhawan" className="sidelogo" />
+        <img src="/images/logo.svg" alt="Ramesht Bhawan" className="sidelogo" />
         <nav>
           {NAV.map((n) => (
             <Link key={n.href} href={n.href} onClick={() => setMenu(false)}
