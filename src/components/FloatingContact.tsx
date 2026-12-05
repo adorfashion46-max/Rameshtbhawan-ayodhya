@@ -4,7 +4,7 @@ export default function FloatingContact({ waHref, telHref }: { waHref: string | 
   return (
     <div className="fixed bottom-5 right-4 z-50 flex flex-col gap-3">
       {telHref && (
-        <a href={telHref} aria-label="Call the hotel" className="flex h-14 w-14 items-center justify-center rounded-full bg-maroon text-ivory shadow-soft transition-transform hover:scale-105">
+        <a href={telHref} aria-label="Call the hotel" className="flex h-14 w-14 items-center justify-center rounded-full bg-maroon text-ivory ring-2 ring-gold-soft shadow-soft transition-transform hover:scale-105">
           <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
             <path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1l-2.2 2.2Z" />
           </svg>
