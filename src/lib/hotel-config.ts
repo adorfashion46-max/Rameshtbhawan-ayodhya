@@ -12,7 +12,7 @@ export const hotelConfig = {
   city: "Ayodhya",
   state: "Uttar Pradesh",
   country: "India",
-  address: "Near Sabji Mandi, Sapt Sagar Colony, Ayodhya, Uttar Pradesh, India",
+  address: "Luvkush Nagar, Ramghat, Near Shyama Sadan Ashram, Ayodhya, Uttar Pradesh, India",
 
   // Phone + WhatsApp default to the number on the hotel signboard.
   // Override anytime via .env.local / Vercel environment variables.
