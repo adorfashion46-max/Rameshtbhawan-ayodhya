@@ -7,7 +7,7 @@ import { resolveContact } from "@/lib/contact";
 export const revalidate = 60;
 export const metadata: Metadata = {
   title: "Contact",
-  description: "Address, phone and directions for Ramesht Bhawan, Near Sabji Mandi, Sapt Sagar Colony, Ayodhya.",
+  description: "Address, phone and directions for Ramesht Bhawan, Luvkush Nagar, Ramghat, Near Shyama Sadan Ashram, Ayodhya.",
 };
 
 export default async function ContactPage() {
