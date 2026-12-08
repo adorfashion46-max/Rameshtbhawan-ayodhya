@@ -2,14 +2,16 @@ import Link from "next/link";
 import ImageFallback from "@/components/ImageFallback";
 import RoomCard from "@/components/RoomCard";
 import SectionHeading from "@/components/SectionHeading";
-import { getRooms, getTestimonials, getHotelSettings } from "@/lib/data";
+import { getRooms, getTestimonials, getHotelSettings, getGallery } from "@/lib/data";
 import { demoAmenities, ayodhyaAttractions } from "@/lib/demo-data";
 import { resolveContact } from "@/lib/contact";
 
 export const revalidate = 60;
 
 export default async function HomePage() {
-  const [{ rooms }, testimonials, settings] = await Promise.all([getRooms(), getTestimonials(), getHotelSettings()]);
+  const [{ rooms }, testimonials, settings, { items: gallery }] = await Promise.all([getRooms(), getTestimonials(), getHotelSettings(), getGallery()]);
+  // Hero photo = the first photo in the admin Gallery (lowest "Sort order").
+  const heroImage = gallery.find((g) => g.image_url)?.image_url || "/images/ramesht-bhawan-front.webp";
   const contact = resolveContact(settings);
   const wa = contact.waHref();
 
@@ -31,7 +33,7 @@ export default async function HomePage() {
             <p className="mt-6 text-xs text-ivory/60">24x7 front desk · AC & Non-AC rooms available</p>
           </div>
           <div className="arch-top overflow-hidden border-4 border-gold/60 shadow-soft">
-            <ImageFallback src="/images/ramesht-bhawan-front.webp" alt="Ramesht Bhawan hotel entrance at night" className="aspect-[4/5] w-full object-cover" />
+            <ImageFallback src={heroImage} alt="Ramesht Bhawan hotel" className="aspect-[4/5] w-full object-cover" />
           </div>
         </div>
       </section>
